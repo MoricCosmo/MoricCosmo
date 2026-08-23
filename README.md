@@ -1,5 +1,6 @@
 # Moric Cosmo
-[![MoricCosmo GitHub stats](https://github-stats-extended.vercel.app/api?username=MoricCosmo)](https://github.com/stats-organization/github-stats-extended)
+Backend-focused Computer Science student building production and client systems with Laravel, SQL, Redis, queues, containers, and Linux.
+Interested in reliable business systems, database design, concurrency, infrastructure, and backend architecture.
 
 ## 🛠️ Skills & Tools
 
