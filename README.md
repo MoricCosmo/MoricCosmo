@@ -1,6 +1,13 @@
-# Moric Cosmo
+Hi, I'm Moric Cosmo 👋
 Backend-focused Computer Science student building production and client systems with Laravel, SQL, Redis, queues, containers, and Linux.
 Interested in reliable business systems, database design, concurrency, infrastructure, and backend architecture.
+
+## 🧩 Selected Projects
+
+- YSF Event Platform [Live App](https://ysf.hsm.or.id) · [Case Study](https://github.com/MoricCosmo/event-registration-case-study)
+- Boutique Rental Platform [Case Study](https://github.com/MoricCosmo/boutique-rental-case-study)
+- Auto Judge [Repository](https://github.com/MoricCosmo/auto-judge-ui)
+- M-Short [Repository](https://github.com/MoricCosmo/M-Short)
 
 ## 🛠️ Skills & Tools
 
@@ -32,6 +39,14 @@ Interested in reliable business systems, database design, concurrency, infrastru
 
 [![Development Tools](https://skillicons.dev/icons?i=git,github,bitbucket,vscode,visualstudio,postman,androidstudio,anaconda,figma\&theme=dark)](https://skillicons.dev)
 
-### 📚 Interested In
+## 🔭 Current Focus
 
-[![Currently Exploring](https://skillicons.dev/icons?i=go,jenkins,kubernetes,rabbitmq,terraform,kafka,graphql,cassandra\&theme=dark)](https://skillicons.dev)
+Database concurrency & transactions · Testing · Security · Observability · System Architecture
+
+## 🧭 Currently Exploring
+
+Go · Kubernetes · Terraform · Kafka · RabbitMQ · Jenkins
+
+## 📫 Contact
+
+[LinkedIn](https://www.linkedin.com/in/moriccosmo/)
